@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08070d">
+  <meta name="description" content="Enter the world of Dark WRLD. Listen to the latest music, explore releases and follow the journey.">
+  <meta property="og:title" content="DARK WRLD — Enter The WRLD">
+  <meta property="og:description" content="Music from the other side of the feeling. Listen now on Spotify.">
+  <title>DARK WRLD — Enter The WRLD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#08070d;--panel:#111019;--white:#f5f2fa;--muted:#a5a0b2;--purple:#a78bfa;--pink:#f05ad7;--line:rgba(255,255,255,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:"Space Grotesk",sans-serif;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 78% 15%,rgba(117,62,190,.2),transparent 36%),radial-gradient(ellipse at 8% 62%,rgba(209,54,164,.11),transparent 32%),linear-gradient(135deg,#08070d 0%,#0b0912 55%,#09070e 100%)}
+    a{color:inherit;text-decoration:none}.mono{font-family:"DM Mono",monospace;text-transform:uppercase;letter-spacing:.16em}
+    .nav{height:82px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:absolute;top:0;width:100%;z-index:5;background:rgba(8,7,13,.48);backdrop-filter:blur(14px)}
+    .brand{font-weight:700;letter-spacing:.19em;font-size:16px}.brand span{color:var(--purple)}.navlinks{display:flex;gap:34px;color:#c7c1d1;font-size:12px;letter-spacing:.13em;text-transform:uppercase}.navlinks a:hover{color:var(--purple)}
+    .nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border:1px solid rgba(191,160,255,.55);border-radius:2px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;transition:.25s}
+    .nav-cta:hover,.button:hover{background:var(--purple);color:#100b19;border-color:var(--purple);transform:translateY(-2px)}
+    .hero{min-height:790px;padding:160px 7vw 90px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:3vw;position:relative}
+    .eyebrow{font-size:10px;color:var(--purple);margin-bottom:28px}.eyebrow:before{content:"";display:inline-block;width:32px;height:1px;background:var(--purple);vertical-align:middle;margin-right:13px}
+    h1{font-size:clamp(72px,12vw,170px);line-height:.78;letter-spacing:-.09em;margin:0 0 34px;font-weight:700}.hero h1 span{display:block;color:transparent;-webkit-text-stroke:1px rgba(245,242,250,.78);padding-left:.12em}
+    .tagline{font-size:clamp(16px,1.8vw,21px);color:#c5bfce;max-width:440px;line-height:1.65;margin:0 0 34px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.button.primary{background:var(--purple);color:#100b19;border-color:var(--purple)}.button.secondary{border-color:var(--line)}
+    .hero-art{height:min(570px,58vw);min-height:390px;position:relative;display:flex;align-items:center;justify-content:center}
+    .orb{width:min(440px,39vw);aspect-ratio:1;border-radius:50%;position:relative;background:radial-gradient(circle at 35% 30%,#b9a1ff 0,#7551b9 12%,#302044 34%,#100d19 62%,#08070d 72%);box-shadow:0 0 90px rgba(157,112,255,.22),inset -28px -25px 60px #050408;animation:float 7s ease-in-out infinite}
+    .orb:before,.orb:after{content:"";position:absolute;border:1px solid rgba(220,197,255,.45);border-radius:50%;inset:-9%;transform:rotate(-24deg) scaleY(.28)}
+    .orb:after{inset:-17%;transform:rotate(31deg) scaleY(.23);border-color:rgba(240,90,215,.38)}
+    .orb-word{position:absolute;z-index:2;font-size:clamp(18px,3vw,35px);font-weight:700;letter-spacing:.25em;text-shadow:0 0 24px #b99bff}
+    .orbit-label{position:absolute;right:0;bottom:8%;font-size:9px;color:var(--muted);writing-mode:vertical-rl}
+    .hero-index{position:absolute;left:7vw;bottom:30px;color:#6e6878;font-size:9px}
+    .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:17px 0;background:rgba(255,255,255,.018);white-space:nowrap}
+    .ticker-track{display:inline-block;animation:marquee 28s linear infinite;color:#bcb3cb;font-size:10px;letter-spacing:.28em}.ticker-track b{color:var(--pink);font-weight:400;padding:0 26px}
+    section{padding:110px 7vw}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:42px}.kicker{font-size:10px;color:var(--pink);margin-bottom:15px}.section-title{font-size:clamp(42px,6vw,76px);letter-spacing:-.065em;line-height:.95;margin:0}.section-copy{max-width:330px;color:var(--muted);font-size:14px;line-height:1.7}
+    .music-grid{display:grid;grid-template-columns:1fr .8fr;gap:22px;align-items:stretch}.spotify-card{padding:22px;background:linear-gradient(145deg,rgba(167,139,250,.12),rgba(255,255,255,.025));border:1px solid var(--line);min-width:0}.spotify-card .mono{font-size:9px;color:#b9a4ed;margin-bottom:17px;display:block}.spotify-frame{width:100%;height:460px;border:0;border-radius:12px;background:#15121c}
+    .music-side{display:flex;flex-direction:column;justify-content:space-between;padding:30px;background:linear-gradient(155deg,#171321,#0e0c14);border:1px solid var(--line);min-height:520px;position:relative;overflow:hidden}
+    .music-side:after{content:"WRLD";position:absolute;right:-24px;bottom:-42px;font-size:clamp(100px,17vw,220px);font-weight:700;letter-spacing:-.12em;color:rgba(255,255,255,.025);pointer-events:none}
+    .music-side h3{font-size:clamp(35px,4vw,54px);letter-spacing:-.07em;line-height:.98;margin:15px 0}.music-side p{color:var(--muted);font-size:14px;line-height:1.8;max-width:340px}.music-side .button{align-self:flex-start;position:relative;z-index:1}
+    .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:9vw;align-items:center;background:rgba(255,255,255,.018);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .about-mark{font-size:clamp(90px,17vw,220px);font-weight:700;letter-spacing:-.13em;line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(167,139,250,.55)}
+    .about-text p{color:#c1bbc9;font-size:17px;line-height:1.9;max-width:610px}.about-text .mono{font-size:9px;color:var(--purple)}
+    .connect{padding-bottom:130px}.connect-box{border:1px solid rgba(167,139,250,.35);padding:clamp(28px,6vw,70px);display:flex;align-items:center;justify-content:space-between;gap:35px;background:radial-gradient(ellipse at 90% 10%,rgba(167,139,250,.16),transparent 45%),#100e17}.connect h2{font-size:clamp(42px,7vw,88px);line-height:.88;letter-spacing:-.08em;margin:0}.connect p{color:var(--muted);font-size:13px;line-height:1.7}
+    footer{padding:28px 7vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;align-items:center;color:#777181;font-size:9px}.footer-links{display:flex;gap:22px}.footer-links a:hover{color:var(--white)}
+    @keyframes float{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-15px) rotate(3deg)}}@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    @media(max-width:850px){.nav{padding:0 5vw}.navlinks{gap:15px}.nav-cta{display:none}.hero{grid-template-columns:1fr;padding:145px 7vw 70px;min-height:auto}.hero-art{height:420px;min-height:0}.orb{width:min(350px,68vw)}.hero-index{display:none}.music-grid,.about{grid-template-columns:1fr}.music-side{min-height:360px}.about{gap:55px}.about-mark{font-size:140px}.section-head{align-items:start;flex-direction:column}.connect-box{align-items:flex-start;flex-direction:column}}
+    @media(max-width:520px){.nav{height:70px}.brand{font-size:13px}.navlinks{gap:12px;font-size:9px}.navlinks a:nth-child(2){display:none}.hero{padding-top:130px}.hero-art{height:330px}.hero h1{font-size:clamp(70px,18vw,100px)}section{padding:78px 6vw}.spotify-card{padding:13px}.spotify-frame{height:430px}.music-side{padding:25px}.about-mark{font-size:105px}footer{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="#home">DARK<span>.</span>WRLD</a>
+    <div class="navlinks"><a href="#music">Music</a><a href="#about">The story</a><a href="#connect">Connect</a></div>
+    <a class="nav-cta" href="https://open.spotify.com/artist/7iWv8ZvaBUkslCwhLUbQl2" target="_blank" rel="noopener">Follow on Spotify ↗</a>
+  </nav>
+
+  <main>
+    <header class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow mono">Independent sound · Uganda</div>
+        <h1>DARK<span>WRLD</span></h1>
+        <p class="tagline">For the ones who feel everything. A soundtrack for the beautiful chaos between pain and purpose.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#music">Enter the music <span>↘</span></a>
+          <a class="button secondary" href="https://open.spotify.com/artist/7iWv8ZvaBUkslCwhLUbQl2" target="_blank" rel="noopener">Spotify profile ↗</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Abstract purple planet artwork">
+        <div class="orb"></div><div class="orb-word">TO THE WRLD</div>
+        <div class="orbit-label mono">NO FEELING LEFT UNHEARD · EST. IN THE DARK</div>
+      </div>
+      <div class="hero-index mono">01 / THE SOUND OF THE UNSEEN</div>
+    </header>
+
+    <div class="ticker"><div class="ticker-track">DARK WRLD <b>✳</b> FEEL IT ALL <b>✳</b> FROM UGANDA TO THE WRLD <b>✳</b> TURN PAIN INTO SOUND <b>✳</b> DARK WRLD <b>✳</b> FEEL IT ALL <b>✳</b> FROM UGANDA TO THE WRLD <b>✳</b> TURN PAIN INTO SOUND <b>✳</b></div></div>
+
+    <section id="music">
+      <div class="section-head">
+        <div><div class="kicker mono">02 / Press play</div><h2 class="section-title">THE MUSIC<br>DOES THE TALKING.</h2></div>
+        <p class="section-copy">Stream the artist page below. Spotify keeps the catalogue connected, so fans can discover the latest tracks and releases in one place.</p>
+      </div>
+      <div class="music-grid">
+        <div class="spotify-card">
+          <span class="mono">Now streaming · Spotify</span>
+          <iframe class="spotify-frame" title="Dark WRLD on Spotify" src="https://open.spotify.com/embed/artist/7iWv8ZvaBUkslCwhLUbQl2?utm_source=generator&theme=0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="music-side">
+          <div><span class="mono">The sound of Dark WRLD</span><h3>LOUDER THAN<br>THE SILENCE.</h3><p>Late-night thoughts. Melodic pain. Dark atmosphere. Press play, find your track, and follow the journey as it unfolds.</p></div>
+          <a class="button primary" href="https://open.spotify.com/artist/7iWv8ZvaBUkslCwhLUbQl2" target="_blank" rel="noopener">Explore all releases ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-mark" aria-hidden="true">D/W</div>
+      <div class="about-text"><div class="mono">03 / Behind the sound</div><h2 class="section-title">WELCOME TO<br>THE OTHER SIDE.</h2><p>Dark WRLD is an independent Ugandan emo rap artist turning real emotion into sound. Blending melodic rap with atmospheric trap, the music lives where heartbreak, late-night thoughts and hope collide. Every track is another page from the WRLD.</p><a class="button secondary" href="https://open.spotify.com/artist/7iWv8ZvaBUkslCwhLUbQl2" target="_blank" rel="noopener">Discover the sound ↗</a></div>
+    </section>
+
+    <section class="connect" id="connect">
+      <div class="connect-box"><div><div class="kicker mono">04 / Stay connected</div><h2>DON'T JUST<br>WATCH THE WRLD.<br>BE IN IT.</h2><p>Follow Dark WRLD on Spotify and be there for every new drop.</p></div><a class="button primary" href="https://open.spotify.com/artist/7iWv8ZvaBUkslCwhLUbQl2" target="_blank" rel="noopener">Follow Dark WRLD ↗</a></div>
+    </section>
+  </main>
+  <footer><div class="mono">© <span id="year"></span> DARK WRLD. ALL FEELINGS RESERVED.</div><div class="footer-links"><a href="#home">Back to top ↑</a><a href="https://open.spotify.com/artist/7iWv8ZvaBUkslCwhLUbQl2" target="_blank" rel="noopener">Spotify ↗</a></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
